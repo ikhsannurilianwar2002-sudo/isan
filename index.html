@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Sweet 16 Miu ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<section id="loading-screen">
+
+<div class="stars"></div>
+
+<div class="loading-content">
+
+<h1 class="loading-title">
+💖 Dành cho Miu 💖
+</h1>
+
+<p class="loading-subtitle">
+ Isan muốn nói điều gì đó...
+</p>
+
+<button id="startBtn">
+✨ Nhấp chuột ✨
+</button>
+
+</div>
+
+</section>
+
+<section id="gift-screen" class="hidden">
+
+<div class="gift-container">
+
+<h2>🎁</h2>
+
+<p>Chạm vào món quà này</p>
+
+<div id="giftBox">
+
+<div class="gift-lid"></div>
+
+<div class="gift-body"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="main-content" class="hidden">
+    <div id="sakura-container"></div>
+    <div id="heart-container"></div>
+    <div id="sparkle-container"></div>
+    
+    <section class="hero">
+    
+    <h1 class="main-title">
+    Happy Sweet 16
+    </h1>
+    
+    <h2 class="name-title">
+    Miu ❤️
+    </h2>
+    
+    <p class="subtitle">
+    
+    </p>
+    
+    </section>
+    
+    <section class="photo-section">
+    
+    <div class="photo-frame">
+    
+    <img src="miu.jpeg" alt="Miu">
+    
+    </div>
+    
+    </section>
+    
+    <section class="message-section">
+    
+    <div class="glass-card">
+    
+    <h2>
+    💌 Một lời nhắn dành cho bạn
+    </h2>
+    
+    <div id="typing-message"></div>
+    
+    </div>
+    
+    </section>
+    
+    <section class="letter-section">
+    
+    <h2>
+    💖 Thư bí mật 💖
+    </h2>
+    
+    <div class="envelope-wrapper">
+    
+    <div id="envelope">
+    
+    <div class="envelope-front">
+    💌
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    <div id="secret-letter" class="hidden">
+    
+    <div class="letter-paper">
+    
+    <h3>
+     Dành cho Miu ❤️
+    </h3>
+    
+    <p>
+        Chúc mừng sinh nhật lần thứ 16, Miu.
+    </p>
+    
+    <p>
+     Mong những điều tốt lành luôn đến với bạn.
+
+     Mong mỗi bước đi của bạn đều tràn đầy may mắn,
+     mong mỗi ngày đều tràn ngập tiếng cười,
+     và mong mọi ước mơ của bạn đều trở thành sự thật.
+        
+     Mong bạn sẽ không bao giờ buồn, vì tôi luôn ở đây.
+    </p>
+    
+    <p>
+    Happy Sweet Sixteen 🎂✨
+    </p>
+    
+    <h4>
+     Trân trọng,,
+    <br>
+    Isan ❤️
+    </h4>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    <section class="memory-wall">
+
+        <h2>
+        📸 Ảnh yêu thích của Isan
+        </h2>
+        
+        <div class="gallery">
+        
+        <div class="gallery-item">
+        <img src="miu7.jpeg" alt="Miu">
+        </div>
+        
+        <div class="gallery-item">
+        <img src="miu6.jpeg" alt="Miu">
+        </div>
+        
+        <div class="gallery-item">
+        <img src="miu3.jpeg" alt="Miu">
+        </div>
+        
+        </div>
+        
+        </section>
+        
+        <section class="final-section">
+        
+        <h2>
+        ✨ Cảm ơn ✨
+        </h2>
+        
+        <p>
+         Cảm ơn bạn đã mở tin nhắn này.
+        </p>
+        
+        <p>
+            Tôi hy vọng năm nay sẽ là năm tuyệt vời nhất trong cuộc đời bạn. Bởi vì tôi luôn ở bên cạnh bạn. :))
+        </p>
+        
+        <h3>
+        — Isan ❤️
+        </h3>
+        
+        <button id="finalBtn">
+        🎉 Nhấp chuột để xem điều bất ngờ cuối cùng. 🎉
+        </button>
+        
+        </section>
+        
+        </section>
+        
+        <!-- OVERLAY KEJUTAN AKHIR -->
+        
+        <div id="finalOverlay">
+        
+        <div class="final-content">
+        
+        <h1>
+        Happy Birthday Miu ❤️
+        </h1>
+        
+        <h2>
+         Từ Isan
+        </h2>
+        
+        <p>
+            hôn hôn hôn hôn :3 :3 :3 :3 <3 ✨
+        </p>
+        
+        </div>
+        
+        </div>
+        
+        <!-- MUSIK -->
+        
+        <audio id="bgMusic" loop>
+        <source src="musik.mp3" type="audio/mpeg">
+        </audio>
+        
+        <script src="script.js"></script>
+        
+        </body>
+        </html>
